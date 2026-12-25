@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #07101f;
+    color: #f4f7fb;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Outfit", system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #00e676;
+  }
+
+  button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid #00e676;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth subtle scrollbars for commentary & chat feeds */
+.feed-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.feed-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.feed-scroll::-webkit-scrollbar-thumb {
+  background: #1e3252;
+  border-radius: 999px;
+}
+
+.feed-scroll::-webkit-scrollbar-thumb:hover {
+  background: #2b4570;
+}
+
+@keyframes ballPop {
+  0% {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-ball-pop {
+  animation: ballPop 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ball-pop {
+    animation: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Krikbuzz Live",
+  "description": "Every Ball. Every Moment. Every Fan. Real-time cricket match centre with live ball-by-ball commentary, over predictions, fan chat, leaderboard, and grounded AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
